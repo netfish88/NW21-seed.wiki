@@ -51,13 +51,13 @@
 - Sublime Text
 - iTerm
 
-** 1주차 목표 **
+**1주차 목표**
 
 * angularJS code school 과정 완료 
 - http://campus.codeschool.com/courses/shaping-up-with-angular-js/
 - 코스 완료 인증샷 스크린 캡쳐 제출
 
-** 2주차 목표 **
+**2주차 목표**
 
 * angularJS 튜토리얼 완료 
 - https://docs.angularjs.org/tutorial
@@ -66,7 +66,7 @@
 - http://gruntjs-kr.herokuapp.com/
 
 * git / github 계정 생성 및 학습
-- 테스트 도구 : Jasmine, Karma, Protrator 활용.
+- 테스트 도구 : Jasmine, Karma, Protrator 활용
 - jasmine http://blog.outsider.ne.kr/673
 
 
