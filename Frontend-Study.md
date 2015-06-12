@@ -41,10 +41,10 @@
 ### 선수 학습
 
 * java script, html, css, bootstrap3 학습 
-  - http://www.w3schools.com/html/
-  - http://www.w3schools.com/css/default.asp
-    - http://www.w3schools.com/js/default.asp
-    - http://www.w3schools.com/bootstrap/default.asp
+ - http://www.w3schools.com/html/
+ - http://www.w3schools.com/css/default.asp
+ - http://www.w3schools.com/js/default.asp
+ - http://www.w3schools.com/bootstrap/default.asp
 
 * 개발 환경 / 도구 설치 
 - WebStorm
