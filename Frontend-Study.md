@@ -59,7 +59,7 @@
 
 **2주차 목표**
 
-* angularJS 튜토리얼 완료 
+* angularJS 튜토리얼 완료
  - https://docs.angularjs.org/tutorial
 
 * brower, grunt, npm / node.js 설치 및 사용법  
