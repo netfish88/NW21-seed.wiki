@@ -35,27 +35,29 @@
 * mongoDB
 
 
+***
+
 
 ### 선수 학습
 
-- java script, html, css, bootstrap3 학습 
-http://www.w3schools.com/html/
-http://www.w3schools.com/css/default.asp
-http://www.w3schools.com/js/default.asp
-http://www.w3schools.com/bootstrap/default.asp
+* java script, html, css, bootstrap3 학습 
+- http://www.w3schools.com/html/
+- http://www.w3schools.com/css/default.asp
+- http://www.w3schools.com/js/default.asp
+- http://www.w3schools.com/bootstrap/default.asp
 
-- 개발 환경 / 도구 설치 
-WebStorm
-Sublime Text
-iTerm
+* 개발 환경 / 도구 설치 
+- WebStorm
+- Sublime Text
+- iTerm
 
-**1주차 목표 **
+** 1주차 목표 **
 
-- angularJS code school 과정 완료 
-http://campus.codeschool.com/courses/shaping-up-with-angular-js/
-코스 완료 인증샷 스크린 캡쳐 제출
+* angularJS code school 과정 완료 
+- http://campus.codeschool.com/courses/shaping-up-with-angular-js/
+- 코스 완료 인증샷 스크린 캡쳐 제출
 
-**2주차 목표 **
+** 2주차 목표 **
 
 * angularJS 튜토리얼 완료 
 - https://docs.angularjs.org/tutorial
