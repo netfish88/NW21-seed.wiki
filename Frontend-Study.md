@@ -46,6 +46,10 @@
  - http://www.w3schools.com/js/default.asp
  - http://www.w3schools.com/bootstrap/default.asp
 
+* codecademy 심화학습 : javascript, jquery, angularJs
+ - http://www.codecademy.com/learn
+
+
 * 개발 환경 / 도구 설치 
  - WebStorm
  - Sublime Text
@@ -68,5 +72,4 @@
 * git / github 계정 생성 및 학습
  - 테스트 도구 : Jasmine, Karma, Protrator 활용
  - jasmine http://blog.outsider.ne.kr/673
-
 
